@@ -13,6 +13,7 @@ nav = [
   { "精錬" = "refining.md" },
   { "ステータス" = "status.md" },
   { "アイテムデータ" = "item-data.md" },
+  { "魔法陣" = "magic-circle.md" },
   { "未整理メモ" = "memo.md" },
 ]
 
